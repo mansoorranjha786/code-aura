@@ -1,0 +1,27 @@
+CAREEM AI CHALLENGE SUBMISSION - CODEAURA
+-----------------------------------------
+
+1. PROTOTYPE LINK & PROMPT STRATEGY
+-----------------------------------
+Prototype: [Insert Your Live Deployment Link Here] 
+(e.g., https://codeaura-prototype.vercel.app)
+
+Prompt Strategy (The "Semantic Sentinel" Approach):
+The prototype was engineered using a "Logic-First" prompt strategy to create a client-side static analysis engine. The architecture focuses on:
+- Lexical Scanning: A character-by-character scanner that maintains state (string literals, bracket depth).
+- Language Signatures: Regex-based profiling for high-confidence detection of 6+ languages.
+- Grammar Sentinels: Language-specific rules (e.g., enforcing semicolons in Java, block colons in Python).
+- Complexity Heuristics: Real-time calculation of cyclomatic complexity to monitor code maintainability.
+
+The logic emphasizes deterministic analysis over LLM inference to ensure 100% privacy and zero-latency feedback.
+
+2. PUBLIC DATASET LINK
+----------------------
+Dataset: [Insert Your Live Deployment Link Here]/dataset.json
+(e.g., https://codeaura-prototype.vercel.app/dataset.json)
+
+The dataset contains a validation suite of edge cases used to calibrate the engine's precision, including broken class syntax and nested logic scenarios.
+
+3. 100-WORD SUMMARY
+-------------------
+CodeAura is a premium AI-powered code review platform designed to elevate software quality through real-time semantic analysis. Unlike traditional linters, CodeAura employs a multi-phase "Semantic Precision" engine that identifies programming languages, validates syntax grammar (e.g., terminal semicolons, block colons), and calculates cyclomatic complexity. Our approach focuses on Actionable Insights, providing users with specific code recommendations for every detected issue. Built with a high-performance React frontend and a glassmorphic aesthetic, CodeAura transforms code auditing into a dynamic, educational experience that helps developers catch critical errors before deployment.

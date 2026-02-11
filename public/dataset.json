@@ -1,0 +1,35 @@
+[
+  {
+    "id": "java-01",
+    "name": "Broken Java Class",
+    "language": "Java",
+    "code": "public class UserProfile() {\n    private String name\n    public void display() {\n        System.out.println(name)\n    }\n}",
+    "expected_errors": [
+      "Classes cannot have parentheses '()'",
+      "Missing terminator ';' in Java statement"
+    ]
+  },
+  {
+    "id": "python-01",
+    "name": "Missing Python Colons",
+    "language": "Python",
+    "code": "def process_data(data)\n    if data is None\n        return\n    print(data)",
+    "expected_errors": [
+      "Missing mandatory colon ':' for block declaration"
+    ]
+  },
+  {
+    "id": "js-01",
+    "name": "Clean React Component",
+    "language": "JavaScript/React",
+    "code": "import React from 'react';\n\nconst Welcome = ({ name }) => {\n    return <h1>Hello, {name}</h1>;\n};",
+    "expected_errors": []
+  },
+  {
+    "id": "complex-01",
+    "name": "Cyclomatic Complexity Test",
+    "language": "JavaScript/React",
+    "code": "function checkLevel(val) {\n  if (val > 10) {\n    if (val < 20) {\n      return 'A';\n    } else {\n      return 'B';\n    }\n  } else {\n    return 'C';\n  }\n}",
+    "expected_errors": []
+  }
+]
